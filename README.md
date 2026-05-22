@@ -1,1 +1,1 @@
-# pythone notes
+# pythone notes for bigginers
